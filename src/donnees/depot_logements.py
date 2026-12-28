@@ -1,0 +1,2 @@
+class DepotLogements:
+    pass
